@@ -72,7 +72,7 @@
 
   [![Gmail](https://img.shields.io/badge/Gmail-dd4b40?style=for-the-badge&logo=gmail&logoColor=fff)](mailto:kauenonato84@gmail.com)
   [![Instagram](https://img.shields.io/badge/Instagram-ff3d7c?style=for-the-badge&logo=instagram&logoColor=fff)](https://www.instagram.com/knp.exe/)
-  
+  [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=fff)](https://discord.com/users/769934906481967125)
   
   
 </div>
@@ -80,7 +80,7 @@
 <div align="center">
   <p align="center">
       <samp>
-        <a href="https://github.com/kauenonato84-cyber">https://www.instagram.com/knp.exe</a>
+        <a href="https://github.com/kauenonato84-cyber">https://discord.com/users/769934906481967125</a>
       </samp>
   </p>
 </div>
