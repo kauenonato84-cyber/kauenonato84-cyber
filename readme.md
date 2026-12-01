@@ -77,23 +77,26 @@
   
 </div>
 
-<div align="center">
-  <p align="center">
-      <samp>
-        <a href="https://github.com/kauenonato84-cyber">https://discord.com/users/769934906481967125</a>
-      </samp>
-  </p>
-</div>
 <br>
 
 </details>
 
 ##
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kauenonato84-cyber/kauenonato84-cyber/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kauenonato84-cyber/kauenonato84-cyber/output/github-snake.svg">
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/kauenonato84-cyber/kauenonato84-cyber/output/github-snake.svg">
+  </picture>
+</div>
+
 <br>
 
 <div align="center">
   <p align="center"><img align="center" src="https://komarev.com/ghpvc/?username=kauenonato84-cyber&style=flat-square&color=9400D3" /></p> 
 </div>
+
+<br>
 
 <br>
