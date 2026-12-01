@@ -27,8 +27,16 @@
 
 <div align="center">
   <a href="https://github.com/kauenonato84-cyber">
-    <img height="180" src="https://github-stats-extended.vercel.app/api?username=kauenonato84-cyber&rank_icon=github&theme=midnight-purple&cache_seconds=1800">
-    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=kauenonato84-cyber&layout=compact&langs_count=8&theme=midnight-purple&count_private=true&cache_seconds=1800">
+    <table>
+      <tr>
+        <td>
+          <img src="https://github-readme-stats.vercel.app/api?username=kauenonato84-cyber&rank_icon=github&theme=midnight-purple&cache_seconds=1800" width="400" />
+        </td>
+        <td>
+          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kauenonato84-cyber&layout=compact&langs_count=8&theme=midnight-purple&count_private=true&cache_seconds=1800" width="400" />
+        </td>
+      </tr>
+    </table>
   </a>
 </div>
 
