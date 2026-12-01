@@ -21,7 +21,6 @@
 <br>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/𓆩🖤𓆪-black" />
 </div>
       
 <br>
@@ -70,18 +69,18 @@
   <br>
   <br>
 
-  <!-- Descomente e preencha quando quiser usar:
+  Descomente e preencha quando quiser usar:
   [![Gmail](https://img.shields.io/badge/Gmail-dd4b40?style=for-the-badge&logo=gmail&logoColor=fff)](mailto:seuemail@gmail.com)
   [![Instagram](https://img.shields.io/badge/Instagram-ff3d7c?style=for-the-badge&logo=instagram&logoColor=fff)](https://www.instagram.com/seu-usuario/)
   [![Linkedin](https://img.shields.io/badge/LinkedIn-007ab9?style=for-the-badge&logo=linkedin&logoColor=fff)](https://www.linkedin.com/in/seu-perfil/)
-  -->
+  
   
 </div>
 
 <div align="center">
   <p align="center">
       <samp>
-        𓆩🖤𓆪 <a href="https://github.com/kauenonato84-cyber">github.com/kauenonato84-cyber</a> 𓆩🖤𓆪
+        <a href="https://github.com/kauenonato84-cyber">https://www.instagram.com/knp.exe</a>
       </samp>
   </p>
 </div>
